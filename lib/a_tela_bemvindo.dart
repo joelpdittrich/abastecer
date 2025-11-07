@@ -21,7 +21,7 @@ class TelaBemVindo extends StatelessWidget {
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.stretch,
           children: [
-            const SizedBox(height: 100),
+            const SizedBox(height: 105),
 
             // 3. Substituímos o Ícone pela sua imagem
             Image.asset(
